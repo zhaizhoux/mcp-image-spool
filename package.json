@@ -1,0 +1,33 @@
+{
+  "name": "mcp-image-spool",
+  "version": "0.1.0",
+  "description": "Save large images from local MCP tool calls to disk and return compact file receipts.",
+  "type": "module",
+  "license": "MIT",
+  "author": "zhaizhoux",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhaizhoux/mcp-image-spool.git"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "bin": {
+    "mcp-image-spool": "bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "lint": "biome ci bin lib examples test",
+    "demo": "node bin/cli.mjs demo"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12"
+  }
+}
